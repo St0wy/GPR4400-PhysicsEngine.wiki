@@ -1,0 +1,3 @@
+Welcome to the Stowy Physics Engine wiki !
+
+[Quickstart](./Quickstart.rest)
