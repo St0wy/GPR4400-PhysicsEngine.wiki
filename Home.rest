@@ -12,6 +12,6 @@ Without Dynamics
 
 #. Create a world
 
-.. code:: cpp
-    DynamicsWorld _world;
-
+```cpp
+DynamicsWorld _world;
+```
