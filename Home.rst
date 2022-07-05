@@ -2,6 +2,13 @@ Welcome to the Stowy Physics Engine wiki !
 
 This is a 2D physics engine made for the GPR4400 module at SAE Institute.
 
+See more
+========
+
+[[Quickstart|Quickstart]]
+
+[[API Documentation|https://st0wy.github.io/GPR4400-PhysicsEngine/]]
+
 Core concepts
 =============
 
@@ -36,10 +43,3 @@ A solver is responsible for reacting to collisions and moving the objects away f
 **Transform**
 
 The transform of an object is its position, scale and rotation.
-
-See more
-========
-
-[[Quickstart|Quickstart]]
-
-[[API Documentation|https://st0wy.github.io/GPR4400-PhysicsEngine/]]
