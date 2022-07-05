@@ -70,8 +70,3 @@ while (true)
     world.Step(deltaTime);
 }
 ```
-
-More info
-=========
-
-
