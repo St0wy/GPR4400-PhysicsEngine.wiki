@@ -3,4 +3,15 @@ Welcome to the StowyPhysicsEngine wiki!
 Quickstart
 ==========
 
+The engine has been separated into two parts : with dynamics and without.
 
+You can have a world with only collisions and also a world with dynamics.
+
+Without Dynamics
+----------------
+
+1. Create a world
+
+```cpp
+DynamicsWorld _world;
+```
