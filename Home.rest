@@ -12,6 +12,6 @@ Without Dynamics
 
 #. Create a world
 
-.. code::C#
+.. code::cpp
     DynamicsWorld _world;
 
