@@ -1,14 +1,12 @@
-Welcome to the StowyPhysicsEngine wiki!
 
-Quickstart
-==========
+The engine does not handle memory itself, everything is handled with raw pointers.
+The user is responsible for the handling of memory.
 
 The engine has been separated into two parts : with dynamics and without.
-
 You can have a world with only collisions and also a world with dynamics.
 
 Without Dynamics
-----------------
+================
 
 Here are the steps to make a world with collisions :
 
@@ -40,7 +38,7 @@ while (true)
 ```
 
 With Dynamics
-----------------
+=============
 
 Creating a world with dynamics is pretty similar to one without
 
@@ -69,6 +67,11 @@ bodies.push_back(std::move(body));
 
 while (true) 
 {
-    world.ResolveCollisions(deltaTime);
+    world.Step(deltaTime);
 }
 ```
+
+More info
+=========
+
+
