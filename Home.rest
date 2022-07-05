@@ -10,8 +10,8 @@ You can have a world with only collisions and also a world with dynamics.
 Without Dynamics
 ----------------
 
-1. Create a world
+#. Create a world
 
-```cpp
-DynamicsWorld _world;
-```
+.. code::C#
+    DynamicsWorld _world;
+
