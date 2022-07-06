@@ -9,11 +9,11 @@ You can have a world with only collisions and also a world with dynamics.
 
 Here are the steps to make a world with collisions :
 
-#. Create a collision world
-#. Create a vector of `CollisionBody`
-#. Create bodies and give them colliders
-#. Add a callback to the body if you want to detect the collision
-#. Step the world in a loop
+1. Create a collision world
+2. Create a vector of `CollisionBody`
+3. Create bodies and give them colliders
+4. Add a callback to the body if you want to detect the collision
+5. Step the world in a loop
 
 ```cpp
 CollisionWorld world;
@@ -42,11 +42,11 @@ Creating a world with dynamics is pretty similar to one without
 
 Here are the steps to make a world with collisions :
 
-#. Create a dynamics world
-#. Add solvers to the world
-#. Create a vector of `Rigidbody`
-#. Create bodies and give them colliders
-#. Step the world in a loop
+1. Create a dynamics world
+2. Add solvers to the world
+3. Create a vector of `Rigidbody`
+4. Create bodies and give them colliders
+5. Step the world in a loop
 
 ```cpp
 DynamicsWorld world;
