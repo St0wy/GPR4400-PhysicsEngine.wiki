@@ -5,13 +5,12 @@ The user is responsible for the handling of memory.
 The engine has been separated into two parts : with dynamics and without.
 You can have a world with only collisions and also a world with dynamics.
 
-Without Dynamics
-================
+# Without Dynamics
 
 Here are the steps to make a world with collisions :
 
 #. Create a collision world
-#. Create a vector of ``CollisionBody``
+#. Create a vector of `CollisionBody`
 #. Create bodies and give them colliders
 #. Add a callback to the body if you want to detect the collision
 #. Step the world in a loop
@@ -37,8 +36,7 @@ while (true)
 }
 ```
 
-With Dynamics
-=============
+# With Dynamics
 
 Creating a world with dynamics is pretty similar to one without
 
@@ -46,7 +44,7 @@ Here are the steps to make a world with collisions :
 
 #. Create a dynamics world
 #. Add solvers to the world
-#. Create a vector of ``Rigidbody``
+#. Create a vector of `Rigidbody`
 #. Create bodies and give them colliders
 #. Step the world in a loop
 
