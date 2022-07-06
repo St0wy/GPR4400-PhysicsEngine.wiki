@@ -1,4 +1,6 @@
 Welcome to the Stowy Physics Engine wiki !
+You can see the available pages in the See more section.
+There is also a link to the doxygen API documentation.
 
 This is a 2D physics engine made for the GPR4400 module at SAE Institute.
 
