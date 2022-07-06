@@ -2,13 +2,13 @@ Welcome to the Stowy Physics Engine wiki !
 
 This is a 2D physics engine made for the GPR4400 module at SAE Institute.
 
-# See more
+## See more
 
 [[Quickstart|Quickstart]]
 
 [[API Documentation|https://st0wy.github.io/GPR4400-PhysicsEngine/]]
 
-# Core concepts
+## Core concepts
 
 **Body**
 
