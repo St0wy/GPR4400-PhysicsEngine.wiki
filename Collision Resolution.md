@@ -13,7 +13,7 @@ Since we know the direction of our impulse, we only need to solve the magnitude 
 
 Let's look at the equations we will use in this process.
 
-$$V_{ab} = V_{b} - V_{a}$$
+\[V_{ab} = V_{b} - V_{a}\]
 
 This creates a vector from position a to position b.
 It gives us the relative velocity from a to b.
