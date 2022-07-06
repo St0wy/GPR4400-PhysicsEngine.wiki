@@ -13,6 +13,8 @@ Since we know the direction of our impulse, we only need to solve the magnitude 
 
 Let's look at the equations we will use in this process.
 
+<img src="https://latex.codecogs.com/svg.image?V_{ab}&space;=&space;V_{b}&space;-&space;V_{a}" title="https://latex.codecogs.com/svg.image?V_{ab} = V_{b} - V_{a}" />
+
 $$V_{ab} = V_{b} - V_{a}$$
 
 This creates a vector from position a to position b.
