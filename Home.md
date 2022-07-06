@@ -10,6 +10,8 @@ This is a 2D physics engine made for the GPR4400 module at SAE Institute.
 
 [[Colliders and Transforms|Colliders and Transforms]]
 
+[[Collision Resolution|Collision Resolution]]
+
 [[API Documentation|https://st0wy.github.io/GPR4400-PhysicsEngine/]]
 
 # Core concepts
