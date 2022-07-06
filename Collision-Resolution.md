@@ -13,7 +13,7 @@ Since we know the direction of our impulse, we only need to solve the magnitude 
 
 Let's look at the equations we will use in this process.
 
-\[V_{ab} = V_{b} - V_{a}\]
+$$V_{ab} = V_{b} - V_{a}$$
 
 This creates a vector from position a to position b.
 It gives us the relative velocity from a to b.
@@ -44,7 +44,7 @@ This is represented by putting the coefficient in negative.
 
 If we want to express these velocities with an impulse, it is done with :
 
-$$V' = V + j \cdot n$$
+$V' = V + j \cdot n$
 
 Here we move the vector $V$ by an amount of $j$ in the direction of $n$.
 
